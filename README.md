@@ -1,28 +1,70 @@
-# Hi, I'm Tanvir Islam 👋
+<!-- Profile README for @Tanviraptigen -->
 
-Welcome to my GitHub profile!
+<div align="center">
 
-I'm a developer and creator interested in building useful digital products, modern web experiences, and practical tools.
+# 👋 Hey, I'm Tanvir Islam
 
-## 🚀 Featured Project
+### Developer • Builder • Curious Mind
 
-### [Klynzo](https://github.com/Tanviraptigen/klynzo-app)
-A project I'm building with a focus on a smooth user experience and useful features.
+I enjoy turning ideas into useful digital experiences — from web applications to mobile-friendly products.
 
-## 🛠️ Interests
-- Web development
-- App development
-- UI/UX and product design
-- AI-powered tools
+[![GitHub](https://img.shields.io/badge/GitHub-Tanviraptigen-181717?style=for-the-badge&logo=github)](https://github.com/Tanviraptigen)
+[![Profile Views](https://komarev.com/ghpvc/?username=Tanviraptigen&style=for-the-badge&color=blueviolet)](https://github.com/Tanviraptigen)
 
-## 🌱 Currently
-- Building and improving Klynzo
-- Learning and exploring new technologies
-- Turning ideas into working projects
-
-## 📫 Connect
-- GitHub: [@Tanviraptigen](https://github.com/Tanviraptigen)
+</div>
 
 ---
 
-*Thanks for visiting my profile!*
+## 🚀 About Me
+
+- 🧩 Building practical digital products and improving their user experience.
+- 🛍️ Working on **Klynzo**, an e-commerce focused app project.
+- 💡 Interested in web development, app development, UI/UX, and AI-powered experiences.
+- 🌱 Always learning, experimenting, and shipping improvements.
+
+## ✨ Featured Project
+
+<div align="center">
+
+### 🛒 [Klynzo App](https://github.com/Tanviraptigen/klynzo-app)
+
+A product-focused application project I'm actively developing.
+
+[![View Repository](https://img.shields.io/badge/Explore-Klynzo_App-6C5CE7?style=for-the-badge&logo=github)](https://github.com/Tanviraptigen/klynzo-app)
+
+</div>
+
+## 🧰 What I Like Working On
+
+| Area | Focus |
+| --- | --- |
+| 🌐 Web | Responsive websites and useful web experiences |
+| 📱 Apps | Mobile-friendly product experiences |
+| 🎨 Design | Clean interfaces and simple user journeys |
+| 🤖 AI | Helpful AI features and conversational experiences |
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tanviraptigen&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Tanvir's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanviraptigen&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Tanviraptigen&theme=tokyonight&hide_border=true)](https://github.com/Tanviraptigen)
+
+</div>
+
+## 🤝 Let's Connect
+
+- GitHub: [@Tanviraptigen](https://github.com/Tanviraptigen)
+- Project: [Klynzo App](https://github.com/Tanviraptigen/klynzo-app)
+
+---
+
+<div align="center">
+
+**Thanks for stopping by!** ⭐
+
+*Keep learning. Keep building. Keep moving forward.*
+
+</div>
