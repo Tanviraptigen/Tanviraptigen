@@ -43,6 +43,25 @@ A product-focused application project I'm actively developing.
 | 🎨 Design | Clean interfaces and simple user journeys |
 | 🤖 AI | Helpful AI features and conversational experiences |
 
+## 📥 Download Klynzo
+
+Get Klynzo for your device from the latest GitHub Release.
+
+<div align="center">
+
+| Platform | Download |
+| --- | --- |
+| 🪟 **Windows** | [Download Setup (.exe)](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-Setup-1.0.0.exe) |
+| 🍎 **macOS (Apple Silicon)** | [Download (.dmg)](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-1.0.0-arm64.dmg) |
+| 🤖 **Android** | [Download APK](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-Android.apk) |
+| 🐧 **Linux** | [Download AppImage](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-1.0.0.AppImage) |
+
+[![All Releases](https://img.shields.io/badge/All%20platforms-View%20releases-6C5CE7?style=for-the-badge&logo=github)](https://github.com/Tanviraptigen/klynzo-app/releases)
+
+</div>
+
+> **Note:** macOS build is currently for Apple Silicon (ARM64). Linux AppImage and Windows installer are available in the v1.0.0 release. Check the releases page for newer builds.
+
 ## 📊 GitHub Overview
 
 <div align="center">
