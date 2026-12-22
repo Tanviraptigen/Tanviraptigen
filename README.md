@@ -51,10 +51,10 @@ Get Klynzo for your device from the latest GitHub Release.
 
 | Platform | Download |
 | --- | --- |
-| 🪟 **Windows** | [Download Setup (.exe)](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-Setup-1.0.0.exe) |
-| 🍎 **macOS (Apple Silicon)** | [Download (.dmg)](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-1.0.0-arm64.dmg) |
-| 🤖 **Android** | [Download APK](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-Android.apk) |
-| 🐧 **Linux** | [Download AppImage](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-1.0.0.AppImage) |
+| [![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows) | [Download Setup (.exe)](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-Setup-1.0.0.exe) |
+| [![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://www.apple.com/macos/) | [Download (.dmg)](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-1.0.0-arm64.dmg) |
+| [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/) | [Download APK](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-Android.apk) |
+| [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/) | [Download AppImage](https://github.com/Tanviraptigen/klynzo-app/releases/download/v1.0.0/Klynzo-1.0.0.AppImage) |
 
 [![All Releases](https://img.shields.io/badge/All%20platforms-View%20releases-6C5CE7?style=for-the-badge&logo=github)](https://github.com/Tanviraptigen/klynzo-app/releases)
 
