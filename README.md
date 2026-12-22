@@ -9,6 +9,7 @@
 I enjoy turning ideas into useful digital experiences — from web applications to mobile-friendly products.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tanviraptigen-181717?style=for-the-badge&logo=github)](https://github.com/Tanviraptigen)
+[![Personal Website](https://img.shields.io/badge/Personal%20Website-tanvir.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://tanvir.netlify.app)
 [![Profile Views](https://komarev.com/ghpvc/?username=Tanviraptigen&style=for-the-badge&color=blueviolet)](https://github.com/Tanviraptigen)
 
 </div>
@@ -75,6 +76,7 @@ Get Klynzo for your device from the latest GitHub Release.
 
 ## 🤝 Let's Connect
 
+- Personal Website: [tanvir.netlify.app](https://tanvir.netlify.app)
 - GitHub: [@Tanviraptigen](https://github.com/Tanviraptigen)
 - Project: [Klynzo App](https://github.com/Tanviraptigen/klynzo-app)
 
